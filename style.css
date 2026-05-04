@@ -1,0 +1,220 @@
+/* ============================================
+   FICHIER : style.css
+   Role : apparence generale du site
+   Couleurs : vert et blanc
+   ============================================ */
+
+/* Style de base pour toute la page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+/* En-tete du site (la bande verte en haut) */
+.entete {
+    background-color: green;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo a gauche et a droite dans l'entete */
+.entete .logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* Texte de bienvenue au centre de l'entete */
+.entete .titre-principal {
+    text-align: center;
+    flex-grow: 1;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Zone centrale qui contient le contenu de la page */
+.contenu {
+    padding: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Titre de section dans le contenu */
+.contenu h1 {
+    color: green;
+    border-bottom: 2px solid green;
+    padding-bottom: 8px;
+}
+
+/* Les liens qui representent les options du menu principal */
+.menu-option {
+    display: block;
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 15px 0;
+    text-decoration: none;
+    font-size: 22px;
+    border-radius: 5px;
+}
+
+/* Quand on passe la souris sur une option du menu */
+.menu-option:hover {
+    background-color: darkgreen;
+}
+
+/* Style general pour les formulaires */
+.formulaire {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Chaque ligne du formulaire (label + champ) */
+.formulaire .champ {
+    margin-bottom: 15px;
+}
+
+/* Les etiquettes (label) des champs */
+.formulaire label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Les champs de saisie */
+.formulaire input,
+.formulaire select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Le bouton de validation */
+.bouton-valider {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 3px;
+    width: 100%;
+}
+
+/* Quand on passe la souris sur le bouton */
+.bouton-valider:hover {
+    background-color: darkgreen;
+}
+
+/* Style pour les tableaux */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/* Cellules du tableau */
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+/* En-tete du tableau */
+table th {
+    background-color: green;
+    color: white;
+}
+
+/* Lignes paires du tableau (pour faciliter la lecture) */
+table tr:nth-child(even) {
+    background-color: #f0f0f0;
+}
+
+/* Messages de succes */
+.message-succes {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 3px;
+}
+
+/* Messages d'erreur */
+.message-erreur {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 3px;
+}
+
+/* Lien simple pour retourner en arriere */
+.lien-retour {
+    display: inline-block;
+    margin-top: 15px;
+    color: green;
+    text-decoration: none;
+}
+
+.lien-retour:hover {
+    text-decoration: underline;
+}
+
+/* Bouton pour afficher/cacher un formulaire d'ajout */
+.bouton-afficher {
+    background-color: white;
+    color: green;
+    border: 2px solid green;
+    padding: 8px 20px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+
+.bouton-afficher:hover {
+    background-color: #e8f5e9;
+}
+
+/* Zone du formulaire d'ajout (cachee par defaut) */
+.zone-formulaire-ajout {
+    display: none;
+    margin-bottom: 20px;
+}
+
+/* Barre de navigation en bas de chaque page */
+.navigation {
+    background-color: #f5f5f5;
+    border-top: 2px solid green;
+    padding: 10px 30px;
+    margin-top: 40px;
+}
+
+.navigation a {
+    color: green;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    text-decoration: underline;
+}
